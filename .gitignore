@@ -1,0 +1,23 @@
+# Local Python and IDE files
+.venv/
+venv/
+.idea/
+.vscode/
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+
+# Full-sheet capture originals stay local
+/data/capture_sources/
+
+# Keep the reference run; leave new experiments local
+/runs/*
+!/runs/v1/
+
+# App cache and local secrets
+.gradio/
+gradio_cached_examples/
+.env
+.env.*
+Thumbs.db
+.DS_Store

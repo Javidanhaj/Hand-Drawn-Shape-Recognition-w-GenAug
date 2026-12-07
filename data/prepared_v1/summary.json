@@ -1,0 +1,54 @@
+{
+  "seed": 42,
+  "captured": 400,
+  "retained": 400,
+  "rejected": 0,
+  "groups": 16,
+  "sheets_by_split": {
+    "train": [
+      "folder:sheet_55188",
+      "folder:sheet_55190",
+      "folder:sheet_55191",
+      "folder:sheet_55192",
+      "folder:sheet_55193",
+      "folder:sheet_55194",
+      "folder:sheet_javidan_20261129_172645",
+      "folder:sheet_javidan_20261129_172726",
+      "folder:sheet_javidan_20261129_173417",
+      "folder:sheet_javidan_20261129_173631",
+      "folder:sheet_javidan_20261129_173649",
+      "folder:sheet_javidan_20261129_173750"
+    ],
+    "val": [
+      "folder:sheet_55189",
+      "folder:sheet_javidan_20261129_173352"
+    ],
+    "test": [
+      "folder:sheet_55195",
+      "folder:sheet_javidan_20261129_173324"
+    ]
+  },
+  "per_split": {
+    "train": {
+      "circle": 58,
+      "heart": 58,
+      "square": 58,
+      "star": 58,
+      "triangle": 58
+    },
+    "val": {
+      "circle": 11,
+      "heart": 11,
+      "square": 11,
+      "star": 11,
+      "triangle": 11
+    },
+    "test": {
+      "circle": 11,
+      "heart": 11,
+      "square": 11,
+      "star": 11,
+      "triangle": 11
+    }
+  }
+}

@@ -1,0 +1,3524 @@
+{
+  "images": [
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 1,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55194/circle/circle_001.png",
+      "path": "raw/sheet_55194/circle/circle_001.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 2,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55194/circle/circle_002.png",
+      "path": "raw/sheet_55194/circle/circle_002.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 3,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55194/circle/circle_003.png",
+      "path": "raw/sheet_55194/circle/circle_003.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 5,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55194/circle/circle_005.png",
+      "path": "raw/sheet_55194/circle/circle_004.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 6,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55194/circle/circle_006.png",
+      "path": "raw/sheet_55194/circle/circle_005.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 1,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55193/circle/circle_008.png",
+      "path": "raw/sheet_55193/circle/circle_006.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 2,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55193/circle/circle_009.png",
+      "path": "raw/sheet_55193/circle/circle_007.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 3,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55193/circle/circle_010.png",
+      "path": "raw/sheet_55193/circle/circle_008.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 5,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55193/circle/circle_012.png",
+      "path": "raw/sheet_55193/circle/circle_009.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 7,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55193/circle/circle_014.png",
+      "path": "raw/sheet_55193/circle/circle_010.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 1,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55192/circle/circle_015.png",
+      "path": "raw/sheet_55192/circle/circle_011.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 2,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55192/circle/circle_016.png",
+      "path": "raw/sheet_55192/circle/circle_012.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 3,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55192/circle/circle_017.png",
+      "path": "raw/sheet_55192/circle/circle_013.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 5,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55192/circle/circle_019.png",
+      "path": "raw/sheet_55192/circle/circle_014.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 7,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55192/circle/circle_021.png",
+      "path": "raw/sheet_55192/circle/circle_015.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 1,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55191/circle/circle_022.png",
+      "path": "raw/sheet_55191/circle/circle_016.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 2,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55191/circle/circle_023.png",
+      "path": "raw/sheet_55191/circle/circle_017.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 3,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55191/circle/circle_024.png",
+      "path": "raw/sheet_55191/circle/circle_018.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 5,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55191/circle/circle_026.png",
+      "path": "raw/sheet_55191/circle/circle_019.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 7,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55191/circle/circle_028.png",
+      "path": "raw/sheet_55191/circle/circle_020.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 1,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55190/circle/circle_029.png",
+      "path": "raw/sheet_55190/circle/circle_021.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 2,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55190/circle/circle_030.png",
+      "path": "raw/sheet_55190/circle/circle_022.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 3,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55190/circle/circle_031.png",
+      "path": "raw/sheet_55190/circle/circle_023.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 4,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55190/circle/circle_032.png",
+      "path": "raw/sheet_55190/circle/circle_024.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 7,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55190/circle/circle_035.png",
+      "path": "raw/sheet_55190/circle/circle_025.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 1,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55189/circle/circle_036.png",
+      "path": "raw/sheet_55189/circle/circle_026.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 2,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55189/circle/circle_037.png",
+      "path": "raw/sheet_55189/circle/circle_027.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 3,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55189/circle/circle_038.png",
+      "path": "raw/sheet_55189/circle/circle_028.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 5,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55189/circle/circle_040.png",
+      "path": "raw/sheet_55189/circle/circle_029.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 6,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55189/circle/circle_041.png",
+      "path": "raw/sheet_55189/circle/circle_030.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 1,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55188/circle/circle_043.png",
+      "path": "raw/sheet_55188/circle/circle_031.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 2,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55188/circle/circle_044.png",
+      "path": "raw/sheet_55188/circle/circle_032.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 4,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55188/circle/circle_046.png",
+      "path": "raw/sheet_55188/circle/circle_033.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 5,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55188/circle/circle_047.png",
+      "path": "raw/sheet_55188/circle/circle_034.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 6,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_55188/circle/circle_048.png",
+      "path": "raw/sheet_55188/circle/circle_035.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 1,
+      "column": 2,
+      "label": "circle",
+      "previous_path": "sheet_55195/circle/circle_050.png",
+      "path": "raw/sheet_55195/circle/circle_036.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 2,
+      "column": 2,
+      "label": "circle",
+      "previous_path": "sheet_55195/circle/circle_051.png",
+      "path": "raw/sheet_55195/circle/circle_037.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 4,
+      "column": 2,
+      "label": "circle",
+      "previous_path": "sheet_55195/circle/circle_053.png",
+      "path": "raw/sheet_55195/circle/circle_038.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 5,
+      "column": 2,
+      "label": "circle",
+      "previous_path": "sheet_55195/circle/circle_054.png",
+      "path": "raw/sheet_55195/circle/circle_039.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 7,
+      "column": 2,
+      "label": "circle",
+      "previous_path": "sheet_55195/circle/circle_056.png",
+      "path": "raw/sheet_55195/circle/circle_040.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 1,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_javidan_20261129_172645/circle/circle_057.png",
+      "path": "raw/sheet_javidan_20261129_172645/circle/circle_041.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 3,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_javidan_20261129_172645/circle/circle_058.png",
+      "path": "raw/sheet_javidan_20261129_172645/circle/circle_042.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 4,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_javidan_20261129_172645/circle/circle_059.png",
+      "path": "raw/sheet_javidan_20261129_172645/circle/circle_043.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 5,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_javidan_20261129_172645/circle/circle_060.png",
+      "path": "raw/sheet_javidan_20261129_172645/circle/circle_044.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 6,
+      "column": 1,
+      "label": "circle",
+      "path": "raw/sheet_javidan_20261129_172645/circle/circle_045.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 7,
+      "column": 1,
+      "label": "circle",
+      "path": "raw/sheet_javidan_20261129_172645/circle/circle_046.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 1,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_javidan_20261129_172726/circle/circle_061.png",
+      "path": "raw/sheet_javidan_20261129_172726/circle/circle_047.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 2,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_javidan_20261129_172726/circle/circle_062.png",
+      "path": "raw/sheet_javidan_20261129_172726/circle/circle_048.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 3,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_javidan_20261129_172726/circle/circle_063.png",
+      "path": "raw/sheet_javidan_20261129_172726/circle/circle_049.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 6,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_javidan_20261129_172726/circle/circle_064.png",
+      "path": "raw/sheet_javidan_20261129_172726/circle/circle_050.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 7,
+      "column": 1,
+      "label": "circle",
+      "path": "raw/sheet_javidan_20261129_172726/circle/circle_051.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 1,
+      "column": 1,
+      "label": "circle",
+      "path": "raw/sheet_javidan_20261129_173324/circle/circle_052.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 2,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_javidan_20261129_173324/circle/circle_065.png",
+      "path": "raw/sheet_javidan_20261129_173324/circle/circle_053.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 3,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_javidan_20261129_173324/circle/circle_066.png",
+      "path": "raw/sheet_javidan_20261129_173324/circle/circle_054.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 5,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_javidan_20261129_173324/circle/circle_067.png",
+      "path": "raw/sheet_javidan_20261129_173324/circle/circle_055.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 6,
+      "column": 1,
+      "label": "circle",
+      "path": "raw/sheet_javidan_20261129_173324/circle/circle_056.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 7,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_javidan_20261129_173324/circle/circle_068.png",
+      "path": "raw/sheet_javidan_20261129_173324/circle/circle_057.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 1,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_javidan_20261129_173352/circle/circle_069.png",
+      "path": "raw/sheet_javidan_20261129_173352/circle/circle_058.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 2,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_javidan_20261129_173352/circle/circle_070.png",
+      "path": "raw/sheet_javidan_20261129_173352/circle/circle_059.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 3,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_javidan_20261129_173352/circle/circle_071.png",
+      "path": "raw/sheet_javidan_20261129_173352/circle/circle_060.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 4,
+      "column": 1,
+      "label": "circle",
+      "path": "raw/sheet_javidan_20261129_173352/circle/circle_061.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 5,
+      "column": 1,
+      "label": "circle",
+      "path": "raw/sheet_javidan_20261129_173352/circle/circle_062.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 6,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_javidan_20261129_173352/circle/circle_072.png",
+      "path": "raw/sheet_javidan_20261129_173352/circle/circle_063.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173417.jpg",
+      "row": 1,
+      "column": 1,
+      "label": "circle",
+      "path": "raw/sheet_javidan_20261129_173417/circle/circle_064.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173417.jpg",
+      "row": 2,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_javidan_20261129_173417/circle/circle_073.png",
+      "path": "raw/sheet_javidan_20261129_173417/circle/circle_065.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173417.jpg",
+      "row": 3,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_javidan_20261129_173417/circle/circle_074.png",
+      "path": "raw/sheet_javidan_20261129_173417/circle/circle_066.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173417.jpg",
+      "row": 5,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_javidan_20261129_173417/circle/circle_075.png",
+      "path": "raw/sheet_javidan_20261129_173417/circle/circle_067.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173417.jpg",
+      "row": 7,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_javidan_20261129_173417/circle/circle_076.png",
+      "path": "raw/sheet_javidan_20261129_173417/circle/circle_068.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173631.jpg",
+      "row": 1,
+      "column": 1,
+      "label": "circle",
+      "path": "raw/sheet_javidan_20261129_173631/circle/circle_069.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173631.jpg",
+      "row": 2,
+      "column": 1,
+      "label": "circle",
+      "path": "raw/sheet_javidan_20261129_173631/circle/circle_070.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173631.jpg",
+      "row": 3,
+      "column": 1,
+      "label": "circle",
+      "path": "raw/sheet_javidan_20261129_173631/circle/circle_071.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 1,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_javidan_20261129_173649/circle/circle_077.png",
+      "path": "raw/sheet_javidan_20261129_173649/circle/circle_072.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 2,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_javidan_20261129_173649/circle/circle_078.png",
+      "path": "raw/sheet_javidan_20261129_173649/circle/circle_073.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 3,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_javidan_20261129_173649/circle/circle_079.png",
+      "path": "raw/sheet_javidan_20261129_173649/circle/circle_074.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 4,
+      "column": 1,
+      "label": "circle",
+      "path": "raw/sheet_javidan_20261129_173649/circle/circle_075.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 6,
+      "column": 1,
+      "label": "circle",
+      "previous_path": "sheet_javidan_20261129_173649/circle/circle_080.png",
+      "path": "raw/sheet_javidan_20261129_173649/circle/circle_076.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 7,
+      "column": 1,
+      "label": "circle",
+      "path": "raw/sheet_javidan_20261129_173649/circle/circle_077.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173750.jpg",
+      "row": 1,
+      "column": 1,
+      "label": "circle",
+      "path": "raw/sheet_javidan_20261129_173750/circle/circle_078.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173750.jpg",
+      "row": 4,
+      "column": 1,
+      "label": "circle",
+      "path": "raw/sheet_javidan_20261129_173750/circle/circle_079.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173750.jpg",
+      "row": 6,
+      "column": 1,
+      "label": "circle",
+      "path": "raw/sheet_javidan_20261129_173750/circle/circle_080.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 1,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55194/square/square_001.png",
+      "path": "raw/sheet_55194/square/square_001.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 2,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55194/square/square_002.png",
+      "path": "raw/sheet_55194/square/square_002.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 3,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55194/square/square_003.png",
+      "path": "raw/sheet_55194/square/square_003.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 5,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55194/square/square_005.png",
+      "path": "raw/sheet_55194/square/square_004.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 6,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55194/square/square_006.png",
+      "path": "raw/sheet_55194/square/square_005.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 1,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55193/square/square_008.png",
+      "path": "raw/sheet_55193/square/square_006.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 2,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55193/square/square_009.png",
+      "path": "raw/sheet_55193/square/square_007.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 3,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55193/square/square_010.png",
+      "path": "raw/sheet_55193/square/square_008.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 5,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55193/square/square_012.png",
+      "path": "raw/sheet_55193/square/square_009.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 7,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55193/square/square_014.png",
+      "path": "raw/sheet_55193/square/square_010.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 1,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55192/square/square_015.png",
+      "path": "raw/sheet_55192/square/square_011.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 2,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55192/square/square_016.png",
+      "path": "raw/sheet_55192/square/square_012.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 3,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55192/square/square_017.png",
+      "path": "raw/sheet_55192/square/square_013.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 5,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55192/square/square_019.png",
+      "path": "raw/sheet_55192/square/square_014.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 7,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55192/square/square_021.png",
+      "path": "raw/sheet_55192/square/square_015.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 1,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55191/square/square_022.png",
+      "path": "raw/sheet_55191/square/square_016.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 2,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55191/square/square_023.png",
+      "path": "raw/sheet_55191/square/square_017.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 3,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55191/square/square_024.png",
+      "path": "raw/sheet_55191/square/square_018.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 5,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55191/square/square_026.png",
+      "path": "raw/sheet_55191/square/square_019.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 7,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55191/square/square_028.png",
+      "path": "raw/sheet_55191/square/square_020.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 1,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55190/square/square_029.png",
+      "path": "raw/sheet_55190/square/square_021.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 2,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55190/square/square_030.png",
+      "path": "raw/sheet_55190/square/square_022.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 3,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55190/square/square_031.png",
+      "path": "raw/sheet_55190/square/square_023.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 4,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55190/square/square_032.png",
+      "path": "raw/sheet_55190/square/square_024.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 7,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55190/square/square_035.png",
+      "path": "raw/sheet_55190/square/square_025.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 1,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55189/square/square_036.png",
+      "path": "raw/sheet_55189/square/square_026.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 2,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55189/square/square_037.png",
+      "path": "raw/sheet_55189/square/square_027.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 3,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55189/square/square_038.png",
+      "path": "raw/sheet_55189/square/square_028.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 5,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55189/square/square_040.png",
+      "path": "raw/sheet_55189/square/square_029.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 6,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55189/square/square_041.png",
+      "path": "raw/sheet_55189/square/square_030.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 1,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55188/square/square_043.png",
+      "path": "raw/sheet_55188/square/square_031.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 2,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55188/square/square_044.png",
+      "path": "raw/sheet_55188/square/square_032.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 4,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55188/square/square_046.png",
+      "path": "raw/sheet_55188/square/square_033.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 5,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55188/square/square_047.png",
+      "path": "raw/sheet_55188/square/square_034.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 6,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_55188/square/square_048.png",
+      "path": "raw/sheet_55188/square/square_035.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 1,
+      "column": 1,
+      "label": "square",
+      "previous_path": "sheet_55195/square/square_050.png",
+      "path": "raw/sheet_55195/square/square_036.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 2,
+      "column": 1,
+      "label": "square",
+      "previous_path": "sheet_55195/square/square_051.png",
+      "path": "raw/sheet_55195/square/square_037.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 4,
+      "column": 1,
+      "label": "square",
+      "previous_path": "sheet_55195/square/square_053.png",
+      "path": "raw/sheet_55195/square/square_038.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 5,
+      "column": 1,
+      "label": "square",
+      "previous_path": "sheet_55195/square/square_054.png",
+      "path": "raw/sheet_55195/square/square_039.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 7,
+      "column": 1,
+      "label": "square",
+      "previous_path": "sheet_55195/square/square_056.png",
+      "path": "raw/sheet_55195/square/square_040.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 1,
+      "column": 2,
+      "label": "square",
+      "path": "raw/sheet_javidan_20261129_172645/square/square_041.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 2,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_javidan_20261129_172645/square/square_057.png",
+      "path": "raw/sheet_javidan_20261129_172645/square/square_042.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 3,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_javidan_20261129_172645/square/square_058.png",
+      "path": "raw/sheet_javidan_20261129_172645/square/square_043.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 4,
+      "column": 2,
+      "label": "square",
+      "path": "raw/sheet_javidan_20261129_172645/square/square_044.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 5,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_javidan_20261129_172645/square/square_059.png",
+      "path": "raw/sheet_javidan_20261129_172645/square/square_045.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 6,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_javidan_20261129_172645/square/square_060.png",
+      "path": "raw/sheet_javidan_20261129_172645/square/square_046.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 2,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_javidan_20261129_172726/square/square_061.png",
+      "path": "raw/sheet_javidan_20261129_172726/square/square_047.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 3,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_javidan_20261129_172726/square/square_062.png",
+      "path": "raw/sheet_javidan_20261129_172726/square/square_048.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 4,
+      "column": 2,
+      "label": "square",
+      "path": "raw/sheet_javidan_20261129_172726/square/square_049.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 5,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_javidan_20261129_172726/square/square_063.png",
+      "path": "raw/sheet_javidan_20261129_172726/square/square_050.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 7,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_javidan_20261129_172726/square/square_064.png",
+      "path": "raw/sheet_javidan_20261129_172726/square/square_051.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 1,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_javidan_20261129_173324/square/square_065.png",
+      "path": "raw/sheet_javidan_20261129_173324/square/square_052.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 2,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_javidan_20261129_173324/square/square_066.png",
+      "path": "raw/sheet_javidan_20261129_173324/square/square_053.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 3,
+      "column": 2,
+      "label": "square",
+      "path": "raw/sheet_javidan_20261129_173324/square/square_054.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 4,
+      "column": 2,
+      "label": "square",
+      "path": "raw/sheet_javidan_20261129_173324/square/square_055.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 5,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_javidan_20261129_173324/square/square_067.png",
+      "path": "raw/sheet_javidan_20261129_173324/square/square_056.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 7,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_javidan_20261129_173324/square/square_068.png",
+      "path": "raw/sheet_javidan_20261129_173324/square/square_057.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 1,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_javidan_20261129_173352/square/square_069.png",
+      "path": "raw/sheet_javidan_20261129_173352/square/square_058.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 2,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_javidan_20261129_173352/square/square_070.png",
+      "path": "raw/sheet_javidan_20261129_173352/square/square_059.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 3,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_javidan_20261129_173352/square/square_071.png",
+      "path": "raw/sheet_javidan_20261129_173352/square/square_060.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 4,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_javidan_20261129_173352/square/square_072.png",
+      "path": "raw/sheet_javidan_20261129_173352/square/square_061.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 5,
+      "column": 2,
+      "label": "square",
+      "path": "raw/sheet_javidan_20261129_173352/square/square_062.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 7,
+      "column": 2,
+      "label": "square",
+      "path": "raw/sheet_javidan_20261129_173352/square/square_063.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173417.jpg",
+      "row": 3,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_javidan_20261129_173417/square/square_073.png",
+      "path": "raw/sheet_javidan_20261129_173417/square/square_064.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173417.jpg",
+      "row": 4,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_javidan_20261129_173417/square/square_074.png",
+      "path": "raw/sheet_javidan_20261129_173417/square/square_065.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173417.jpg",
+      "row": 5,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_javidan_20261129_173417/square/square_075.png",
+      "path": "raw/sheet_javidan_20261129_173417/square/square_066.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173417.jpg",
+      "row": 6,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_javidan_20261129_173417/square/square_076.png",
+      "path": "raw/sheet_javidan_20261129_173417/square/square_067.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173417.jpg",
+      "row": 7,
+      "column": 2,
+      "label": "square",
+      "path": "raw/sheet_javidan_20261129_173417/square/square_068.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173631.jpg",
+      "row": 2,
+      "column": 2,
+      "label": "square",
+      "path": "raw/sheet_javidan_20261129_173631/square/square_069.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173631.jpg",
+      "row": 3,
+      "column": 2,
+      "label": "square",
+      "path": "raw/sheet_javidan_20261129_173631/square/square_070.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173631.jpg",
+      "row": 6,
+      "column": 2,
+      "label": "square",
+      "path": "raw/sheet_javidan_20261129_173631/square/square_071.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 1,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_javidan_20261129_173649/square/square_077.png",
+      "path": "raw/sheet_javidan_20261129_173649/square/square_072.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 2,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_javidan_20261129_173649/square/square_078.png",
+      "path": "raw/sheet_javidan_20261129_173649/square/square_073.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 3,
+      "column": 2,
+      "label": "square",
+      "path": "raw/sheet_javidan_20261129_173649/square/square_074.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 5,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_javidan_20261129_173649/square/square_079.png",
+      "path": "raw/sheet_javidan_20261129_173649/square/square_075.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 6,
+      "column": 2,
+      "label": "square",
+      "path": "raw/sheet_javidan_20261129_173649/square/square_076.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 7,
+      "column": 2,
+      "label": "square",
+      "previous_path": "sheet_javidan_20261129_173649/square/square_080.png",
+      "path": "raw/sheet_javidan_20261129_173649/square/square_077.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173750.jpg",
+      "row": 1,
+      "column": 2,
+      "label": "square",
+      "path": "raw/sheet_javidan_20261129_173750/square/square_078.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173750.jpg",
+      "row": 3,
+      "column": 2,
+      "label": "square",
+      "path": "raw/sheet_javidan_20261129_173750/square/square_079.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173750.jpg",
+      "row": 7,
+      "column": 2,
+      "label": "square",
+      "path": "raw/sheet_javidan_20261129_173750/square/square_080.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 1,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55194/triangle/triangle_001.png",
+      "path": "raw/sheet_55194/triangle/triangle_001.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 2,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55194/triangle/triangle_002.png",
+      "path": "raw/sheet_55194/triangle/triangle_002.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 3,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55194/triangle/triangle_003.png",
+      "path": "raw/sheet_55194/triangle/triangle_003.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 5,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55194/triangle/triangle_005.png",
+      "path": "raw/sheet_55194/triangle/triangle_004.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 6,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55194/triangle/triangle_006.png",
+      "path": "raw/sheet_55194/triangle/triangle_005.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 1,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55193/triangle/triangle_008.png",
+      "path": "raw/sheet_55193/triangle/triangle_006.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 2,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55193/triangle/triangle_009.png",
+      "path": "raw/sheet_55193/triangle/triangle_007.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 3,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55193/triangle/triangle_010.png",
+      "path": "raw/sheet_55193/triangle/triangle_008.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 5,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55193/triangle/triangle_012.png",
+      "path": "raw/sheet_55193/triangle/triangle_009.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 7,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55193/triangle/triangle_014.png",
+      "path": "raw/sheet_55193/triangle/triangle_010.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 1,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55192/triangle/triangle_015.png",
+      "path": "raw/sheet_55192/triangle/triangle_011.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 2,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55192/triangle/triangle_016.png",
+      "path": "raw/sheet_55192/triangle/triangle_012.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 3,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55192/triangle/triangle_017.png",
+      "path": "raw/sheet_55192/triangle/triangle_013.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 5,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55192/triangle/triangle_019.png",
+      "path": "raw/sheet_55192/triangle/triangle_014.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 7,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55192/triangle/triangle_021.png",
+      "path": "raw/sheet_55192/triangle/triangle_015.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 1,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55191/triangle/triangle_022.png",
+      "path": "raw/sheet_55191/triangle/triangle_016.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 2,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55191/triangle/triangle_023.png",
+      "path": "raw/sheet_55191/triangle/triangle_017.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 3,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55191/triangle/triangle_024.png",
+      "path": "raw/sheet_55191/triangle/triangle_018.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 5,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55191/triangle/triangle_026.png",
+      "path": "raw/sheet_55191/triangle/triangle_019.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 7,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55191/triangle/triangle_028.png",
+      "path": "raw/sheet_55191/triangle/triangle_020.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 1,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55190/triangle/triangle_029.png",
+      "path": "raw/sheet_55190/triangle/triangle_021.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 2,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55190/triangle/triangle_030.png",
+      "path": "raw/sheet_55190/triangle/triangle_022.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 3,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55190/triangle/triangle_031.png",
+      "path": "raw/sheet_55190/triangle/triangle_023.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 4,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55190/triangle/triangle_032.png",
+      "path": "raw/sheet_55190/triangle/triangle_024.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 7,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55190/triangle/triangle_035.png",
+      "path": "raw/sheet_55190/triangle/triangle_025.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 1,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55189/triangle/triangle_036.png",
+      "path": "raw/sheet_55189/triangle/triangle_026.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 2,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55189/triangle/triangle_037.png",
+      "path": "raw/sheet_55189/triangle/triangle_027.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 3,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55189/triangle/triangle_038.png",
+      "path": "raw/sheet_55189/triangle/triangle_028.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 5,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55189/triangle/triangle_040.png",
+      "path": "raw/sheet_55189/triangle/triangle_029.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 6,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55189/triangle/triangle_041.png",
+      "path": "raw/sheet_55189/triangle/triangle_030.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 1,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55188/triangle/triangle_043.png",
+      "path": "raw/sheet_55188/triangle/triangle_031.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 2,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55188/triangle/triangle_044.png",
+      "path": "raw/sheet_55188/triangle/triangle_032.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 4,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55188/triangle/triangle_046.png",
+      "path": "raw/sheet_55188/triangle/triangle_033.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 5,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55188/triangle/triangle_047.png",
+      "path": "raw/sheet_55188/triangle/triangle_034.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 6,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55188/triangle/triangle_048.png",
+      "path": "raw/sheet_55188/triangle/triangle_035.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 1,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55195/triangle/triangle_050.png",
+      "path": "raw/sheet_55195/triangle/triangle_036.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 2,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55195/triangle/triangle_051.png",
+      "path": "raw/sheet_55195/triangle/triangle_037.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 4,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55195/triangle/triangle_053.png",
+      "path": "raw/sheet_55195/triangle/triangle_038.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 5,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55195/triangle/triangle_054.png",
+      "path": "raw/sheet_55195/triangle/triangle_039.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 7,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_55195/triangle/triangle_056.png",
+      "path": "raw/sheet_55195/triangle/triangle_040.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 1,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_javidan_20261129_172645/triangle/triangle_057.png",
+      "path": "raw/sheet_javidan_20261129_172645/triangle/triangle_041.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 2,
+      "column": 3,
+      "label": "triangle",
+      "path": "raw/sheet_javidan_20261129_172645/triangle/triangle_042.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 3,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_javidan_20261129_172645/triangle/triangle_058.png",
+      "path": "raw/sheet_javidan_20261129_172645/triangle/triangle_043.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 4,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_javidan_20261129_172645/triangle/triangle_059.png",
+      "path": "raw/sheet_javidan_20261129_172645/triangle/triangle_044.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 5,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_javidan_20261129_172645/triangle/triangle_060.png",
+      "path": "raw/sheet_javidan_20261129_172645/triangle/triangle_045.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 6,
+      "column": 3,
+      "label": "triangle",
+      "path": "raw/sheet_javidan_20261129_172645/triangle/triangle_046.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 1,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_javidan_20261129_172726/triangle/triangle_061.png",
+      "path": "raw/sheet_javidan_20261129_172726/triangle/triangle_047.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 2,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_javidan_20261129_172726/triangle/triangle_062.png",
+      "path": "raw/sheet_javidan_20261129_172726/triangle/triangle_048.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 3,
+      "column": 3,
+      "label": "triangle",
+      "path": "raw/sheet_javidan_20261129_172726/triangle/triangle_049.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 4,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_javidan_20261129_172726/triangle/triangle_063.png",
+      "path": "raw/sheet_javidan_20261129_172726/triangle/triangle_050.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 5,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_javidan_20261129_172726/triangle/triangle_064.png",
+      "path": "raw/sheet_javidan_20261129_172726/triangle/triangle_051.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 1,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_javidan_20261129_173324/triangle/triangle_065.png",
+      "path": "raw/sheet_javidan_20261129_173324/triangle/triangle_052.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 2,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_javidan_20261129_173324/triangle/triangle_066.png",
+      "path": "raw/sheet_javidan_20261129_173324/triangle/triangle_053.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 3,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_javidan_20261129_173324/triangle/triangle_067.png",
+      "path": "raw/sheet_javidan_20261129_173324/triangle/triangle_054.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 4,
+      "column": 3,
+      "label": "triangle",
+      "path": "raw/sheet_javidan_20261129_173324/triangle/triangle_055.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 6,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_javidan_20261129_173324/triangle/triangle_068.png",
+      "path": "raw/sheet_javidan_20261129_173324/triangle/triangle_056.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 7,
+      "column": 3,
+      "label": "triangle",
+      "path": "raw/sheet_javidan_20261129_173324/triangle/triangle_057.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 1,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_javidan_20261129_173352/triangle/triangle_069.png",
+      "path": "raw/sheet_javidan_20261129_173352/triangle/triangle_058.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 2,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_javidan_20261129_173352/triangle/triangle_070.png",
+      "path": "raw/sheet_javidan_20261129_173352/triangle/triangle_059.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 3,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_javidan_20261129_173352/triangle/triangle_071.png",
+      "path": "raw/sheet_javidan_20261129_173352/triangle/triangle_060.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 4,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_javidan_20261129_173352/triangle/triangle_072.png",
+      "path": "raw/sheet_javidan_20261129_173352/triangle/triangle_061.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 5,
+      "column": 3,
+      "label": "triangle",
+      "path": "raw/sheet_javidan_20261129_173352/triangle/triangle_062.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 6,
+      "column": 3,
+      "label": "triangle",
+      "path": "raw/sheet_javidan_20261129_173352/triangle/triangle_063.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173417.jpg",
+      "row": 2,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_javidan_20261129_173417/triangle/triangle_073.png",
+      "path": "raw/sheet_javidan_20261129_173417/triangle/triangle_064.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173417.jpg",
+      "row": 3,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_javidan_20261129_173417/triangle/triangle_074.png",
+      "path": "raw/sheet_javidan_20261129_173417/triangle/triangle_065.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173417.jpg",
+      "row": 4,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_javidan_20261129_173417/triangle/triangle_075.png",
+      "path": "raw/sheet_javidan_20261129_173417/triangle/triangle_066.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173417.jpg",
+      "row": 5,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_javidan_20261129_173417/triangle/triangle_076.png",
+      "path": "raw/sheet_javidan_20261129_173417/triangle/triangle_067.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173417.jpg",
+      "row": 6,
+      "column": 3,
+      "label": "triangle",
+      "path": "raw/sheet_javidan_20261129_173417/triangle/triangle_068.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173631.jpg",
+      "row": 1,
+      "column": 3,
+      "label": "triangle",
+      "path": "raw/sheet_javidan_20261129_173631/triangle/triangle_069.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173631.jpg",
+      "row": 4,
+      "column": 3,
+      "label": "triangle",
+      "path": "raw/sheet_javidan_20261129_173631/triangle/triangle_070.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173631.jpg",
+      "row": 5,
+      "column": 3,
+      "label": "triangle",
+      "path": "raw/sheet_javidan_20261129_173631/triangle/triangle_071.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 1,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_javidan_20261129_173649/triangle/triangle_077.png",
+      "path": "raw/sheet_javidan_20261129_173649/triangle/triangle_072.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 2,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_javidan_20261129_173649/triangle/triangle_078.png",
+      "path": "raw/sheet_javidan_20261129_173649/triangle/triangle_073.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 3,
+      "column": 3,
+      "label": "triangle",
+      "path": "raw/sheet_javidan_20261129_173649/triangle/triangle_074.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 4,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_javidan_20261129_173649/triangle/triangle_079.png",
+      "path": "raw/sheet_javidan_20261129_173649/triangle/triangle_075.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 5,
+      "column": 3,
+      "label": "triangle",
+      "path": "raw/sheet_javidan_20261129_173649/triangle/triangle_076.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 6,
+      "column": 3,
+      "label": "triangle",
+      "previous_path": "sheet_javidan_20261129_173649/triangle/triangle_080.png",
+      "path": "raw/sheet_javidan_20261129_173649/triangle/triangle_077.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173750.jpg",
+      "row": 1,
+      "column": 3,
+      "label": "triangle",
+      "path": "raw/sheet_javidan_20261129_173750/triangle/triangle_078.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173750.jpg",
+      "row": 2,
+      "column": 3,
+      "label": "triangle",
+      "path": "raw/sheet_javidan_20261129_173750/triangle/triangle_079.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173750.jpg",
+      "row": 5,
+      "column": 3,
+      "label": "triangle",
+      "path": "raw/sheet_javidan_20261129_173750/triangle/triangle_080.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 1,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55194/star/star_001.png",
+      "path": "raw/sheet_55194/star/star_001.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 2,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55194/star/star_002.png",
+      "path": "raw/sheet_55194/star/star_002.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 3,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55194/star/star_003.png",
+      "path": "raw/sheet_55194/star/star_003.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 5,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55194/star/star_005.png",
+      "path": "raw/sheet_55194/star/star_004.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 6,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55194/star/star_006.png",
+      "path": "raw/sheet_55194/star/star_005.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 1,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55193/star/star_008.png",
+      "path": "raw/sheet_55193/star/star_006.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 2,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55193/star/star_009.png",
+      "path": "raw/sheet_55193/star/star_007.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 3,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55193/star/star_010.png",
+      "path": "raw/sheet_55193/star/star_008.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 5,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55193/star/star_012.png",
+      "path": "raw/sheet_55193/star/star_009.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 7,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55193/star/star_014.png",
+      "path": "raw/sheet_55193/star/star_010.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 1,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55192/star/star_015.png",
+      "path": "raw/sheet_55192/star/star_011.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 2,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55192/star/star_016.png",
+      "path": "raw/sheet_55192/star/star_012.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 3,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55192/star/star_017.png",
+      "path": "raw/sheet_55192/star/star_013.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 5,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55192/star/star_019.png",
+      "path": "raw/sheet_55192/star/star_014.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 7,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55192/star/star_021.png",
+      "path": "raw/sheet_55192/star/star_015.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 1,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55191/star/star_022.png",
+      "path": "raw/sheet_55191/star/star_016.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 2,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55191/star/star_023.png",
+      "path": "raw/sheet_55191/star/star_017.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 3,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55191/star/star_024.png",
+      "path": "raw/sheet_55191/star/star_018.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 5,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55191/star/star_026.png",
+      "path": "raw/sheet_55191/star/star_019.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 7,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55191/star/star_028.png",
+      "path": "raw/sheet_55191/star/star_020.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 1,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55190/star/star_029.png",
+      "path": "raw/sheet_55190/star/star_021.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 2,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55190/star/star_030.png",
+      "path": "raw/sheet_55190/star/star_022.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 3,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55190/star/star_031.png",
+      "path": "raw/sheet_55190/star/star_023.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 4,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55190/star/star_032.png",
+      "path": "raw/sheet_55190/star/star_024.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 7,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55190/star/star_035.png",
+      "path": "raw/sheet_55190/star/star_025.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 1,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55189/star/star_036.png",
+      "path": "raw/sheet_55189/star/star_026.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 2,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55189/star/star_037.png",
+      "path": "raw/sheet_55189/star/star_027.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 3,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55189/star/star_038.png",
+      "path": "raw/sheet_55189/star/star_028.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 5,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55189/star/star_040.png",
+      "path": "raw/sheet_55189/star/star_029.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 6,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55189/star/star_041.png",
+      "path": "raw/sheet_55189/star/star_030.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 1,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55188/star/star_043.png",
+      "path": "raw/sheet_55188/star/star_031.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 2,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55188/star/star_044.png",
+      "path": "raw/sheet_55188/star/star_032.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 4,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55188/star/star_046.png",
+      "path": "raw/sheet_55188/star/star_033.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 5,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55188/star/star_047.png",
+      "path": "raw/sheet_55188/star/star_034.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 6,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55188/star/star_048.png",
+      "path": "raw/sheet_55188/star/star_035.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 1,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55195/star/star_050.png",
+      "path": "raw/sheet_55195/star/star_036.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 2,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55195/star/star_051.png",
+      "path": "raw/sheet_55195/star/star_037.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 4,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55195/star/star_053.png",
+      "path": "raw/sheet_55195/star/star_038.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 5,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55195/star/star_054.png",
+      "path": "raw/sheet_55195/star/star_039.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 7,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_55195/star/star_056.png",
+      "path": "raw/sheet_55195/star/star_040.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 2,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_javidan_20261129_172645/star/star_057.png",
+      "path": "raw/sheet_javidan_20261129_172645/star/star_041.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 3,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_javidan_20261129_172645/star/star_058.png",
+      "path": "raw/sheet_javidan_20261129_172645/star/star_042.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 4,
+      "column": 4,
+      "label": "star",
+      "path": "raw/sheet_javidan_20261129_172645/star/star_043.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 5,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_javidan_20261129_172645/star/star_059.png",
+      "path": "raw/sheet_javidan_20261129_172645/star/star_044.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 6,
+      "column": 4,
+      "label": "star",
+      "path": "raw/sheet_javidan_20261129_172645/star/star_045.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 7,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_javidan_20261129_172645/star/star_060.png",
+      "path": "raw/sheet_javidan_20261129_172645/star/star_046.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 1,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_javidan_20261129_172726/star/star_061.png",
+      "path": "raw/sheet_javidan_20261129_172726/star/star_047.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 3,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_javidan_20261129_172726/star/star_062.png",
+      "path": "raw/sheet_javidan_20261129_172726/star/star_048.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 5,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_javidan_20261129_172726/star/star_063.png",
+      "path": "raw/sheet_javidan_20261129_172726/star/star_049.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 6,
+      "column": 4,
+      "label": "star",
+      "path": "raw/sheet_javidan_20261129_172726/star/star_050.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 7,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_javidan_20261129_172726/star/star_064.png",
+      "path": "raw/sheet_javidan_20261129_172726/star/star_051.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 1,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_javidan_20261129_173324/star/star_065.png",
+      "path": "raw/sheet_javidan_20261129_173324/star/star_052.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 2,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_javidan_20261129_173324/star/star_066.png",
+      "path": "raw/sheet_javidan_20261129_173324/star/star_053.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 4,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_javidan_20261129_173324/star/star_067.png",
+      "path": "raw/sheet_javidan_20261129_173324/star/star_054.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 5,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_javidan_20261129_173324/star/star_068.png",
+      "path": "raw/sheet_javidan_20261129_173324/star/star_055.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 6,
+      "column": 4,
+      "label": "star",
+      "path": "raw/sheet_javidan_20261129_173324/star/star_056.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 7,
+      "column": 4,
+      "label": "star",
+      "path": "raw/sheet_javidan_20261129_173324/star/star_057.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 1,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_javidan_20261129_173352/star/star_069.png",
+      "path": "raw/sheet_javidan_20261129_173352/star/star_058.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 2,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_javidan_20261129_173352/star/star_070.png",
+      "path": "raw/sheet_javidan_20261129_173352/star/star_059.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 3,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_javidan_20261129_173352/star/star_071.png",
+      "path": "raw/sheet_javidan_20261129_173352/star/star_060.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 5,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_javidan_20261129_173352/star/star_072.png",
+      "path": "raw/sheet_javidan_20261129_173352/star/star_061.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 6,
+      "column": 4,
+      "label": "star",
+      "path": "raw/sheet_javidan_20261129_173352/star/star_062.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 7,
+      "column": 4,
+      "label": "star",
+      "path": "raw/sheet_javidan_20261129_173352/star/star_063.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173417.jpg",
+      "row": 1,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_javidan_20261129_173417/star/star_073.png",
+      "path": "raw/sheet_javidan_20261129_173417/star/star_064.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173417.jpg",
+      "row": 2,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_javidan_20261129_173417/star/star_074.png",
+      "path": "raw/sheet_javidan_20261129_173417/star/star_065.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173417.jpg",
+      "row": 3,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_javidan_20261129_173417/star/star_075.png",
+      "path": "raw/sheet_javidan_20261129_173417/star/star_066.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173417.jpg",
+      "row": 7,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_javidan_20261129_173417/star/star_076.png",
+      "path": "raw/sheet_javidan_20261129_173417/star/star_067.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173631.jpg",
+      "row": 1,
+      "column": 4,
+      "label": "star",
+      "path": "raw/sheet_javidan_20261129_173631/star/star_068.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173631.jpg",
+      "row": 2,
+      "column": 4,
+      "label": "star",
+      "path": "raw/sheet_javidan_20261129_173631/star/star_069.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173631.jpg",
+      "row": 4,
+      "column": 4,
+      "label": "star",
+      "path": "raw/sheet_javidan_20261129_173631/star/star_070.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 1,
+      "column": 4,
+      "label": "star",
+      "path": "raw/sheet_javidan_20261129_173649/star/star_071.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 2,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_javidan_20261129_173649/star/star_077.png",
+      "path": "raw/sheet_javidan_20261129_173649/star/star_072.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 3,
+      "column": 4,
+      "label": "star",
+      "path": "raw/sheet_javidan_20261129_173649/star/star_073.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 4,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_javidan_20261129_173649/star/star_078.png",
+      "path": "raw/sheet_javidan_20261129_173649/star/star_074.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 5,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_javidan_20261129_173649/star/star_079.png",
+      "path": "raw/sheet_javidan_20261129_173649/star/star_075.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 7,
+      "column": 4,
+      "label": "star",
+      "previous_path": "sheet_javidan_20261129_173649/star/star_080.png",
+      "path": "raw/sheet_javidan_20261129_173649/star/star_076.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173750.jpg",
+      "row": 1,
+      "column": 4,
+      "label": "star",
+      "path": "raw/sheet_javidan_20261129_173750/star/star_077.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173750.jpg",
+      "row": 2,
+      "column": 4,
+      "label": "star",
+      "path": "raw/sheet_javidan_20261129_173750/star/star_078.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173750.jpg",
+      "row": 3,
+      "column": 4,
+      "label": "star",
+      "path": "raw/sheet_javidan_20261129_173750/star/star_079.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173750.jpg",
+      "row": 5,
+      "column": 4,
+      "label": "star",
+      "path": "raw/sheet_javidan_20261129_173750/star/star_080.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 1,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55194/heart/heart_001.png",
+      "path": "raw/sheet_55194/heart/heart_001.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 2,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55194/heart/heart_002.png",
+      "path": "raw/sheet_55194/heart/heart_002.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 3,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55194/heart/heart_003.png",
+      "path": "raw/sheet_55194/heart/heart_003.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 5,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55194/heart/heart_005.png",
+      "path": "raw/sheet_55194/heart/heart_004.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55194.jpg",
+      "row": 6,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55194/heart/heart_006.png",
+      "path": "raw/sheet_55194/heart/heart_005.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 1,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55193/heart/heart_008.png",
+      "path": "raw/sheet_55193/heart/heart_006.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 2,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55193/heart/heart_009.png",
+      "path": "raw/sheet_55193/heart/heart_007.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 3,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55193/heart/heart_010.png",
+      "path": "raw/sheet_55193/heart/heart_008.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 5,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55193/heart/heart_012.png",
+      "path": "raw/sheet_55193/heart/heart_009.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55193.jpg",
+      "row": 7,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55193/heart/heart_014.png",
+      "path": "raw/sheet_55193/heart/heart_010.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 1,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55192/heart/heart_015.png",
+      "path": "raw/sheet_55192/heart/heart_011.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 2,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55192/heart/heart_016.png",
+      "path": "raw/sheet_55192/heart/heart_012.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 3,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55192/heart/heart_017.png",
+      "path": "raw/sheet_55192/heart/heart_013.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 5,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55192/heart/heart_019.png",
+      "path": "raw/sheet_55192/heart/heart_014.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55192.jpg",
+      "row": 7,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55192/heart/heart_021.png",
+      "path": "raw/sheet_55192/heart/heart_015.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 1,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55191/heart/heart_022.png",
+      "path": "raw/sheet_55191/heart/heart_016.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 2,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55191/heart/heart_023.png",
+      "path": "raw/sheet_55191/heart/heart_017.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 3,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55191/heart/heart_024.png",
+      "path": "raw/sheet_55191/heart/heart_018.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 5,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55191/heart/heart_026.png",
+      "path": "raw/sheet_55191/heart/heart_019.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55191.jpg",
+      "row": 7,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55191/heart/heart_028.png",
+      "path": "raw/sheet_55191/heart/heart_020.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 1,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55190/heart/heart_029.png",
+      "path": "raw/sheet_55190/heart/heart_021.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 2,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55190/heart/heart_030.png",
+      "path": "raw/sheet_55190/heart/heart_022.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 3,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55190/heart/heart_031.png",
+      "path": "raw/sheet_55190/heart/heart_023.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 4,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55190/heart/heart_032.png",
+      "path": "raw/sheet_55190/heart/heart_024.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55190.jpg",
+      "row": 7,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55190/heart/heart_035.png",
+      "path": "raw/sheet_55190/heart/heart_025.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 1,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55189/heart/heart_036.png",
+      "path": "raw/sheet_55189/heart/heart_026.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 2,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55189/heart/heart_037.png",
+      "path": "raw/sheet_55189/heart/heart_027.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 3,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55189/heart/heart_038.png",
+      "path": "raw/sheet_55189/heart/heart_028.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 5,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55189/heart/heart_040.png",
+      "path": "raw/sheet_55189/heart/heart_029.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55189.jpg",
+      "row": 6,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55189/heart/heart_041.png",
+      "path": "raw/sheet_55189/heart/heart_030.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 1,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55188/heart/heart_043.png",
+      "path": "raw/sheet_55188/heart/heart_031.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 2,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55188/heart/heart_044.png",
+      "path": "raw/sheet_55188/heart/heart_032.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 4,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55188/heart/heart_046.png",
+      "path": "raw/sheet_55188/heart/heart_033.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 5,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55188/heart/heart_047.png",
+      "path": "raw/sheet_55188/heart/heart_034.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55188.jpg",
+      "row": 6,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55188/heart/heart_048.png",
+      "path": "raw/sheet_55188/heart/heart_035.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 1,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55195/heart/heart_050.png",
+      "path": "raw/sheet_55195/heart/heart_036.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 2,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55195/heart/heart_051.png",
+      "path": "raw/sheet_55195/heart/heart_037.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 4,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55195/heart/heart_053.png",
+      "path": "raw/sheet_55195/heart/heart_038.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 5,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55195/heart/heart_054.png",
+      "path": "raw/sheet_55195/heart/heart_039.png"
+    },
+    {
+      "contributor": "mate",
+      "source_sheet": "55195.jpg",
+      "row": 7,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_55195/heart/heart_056.png",
+      "path": "raw/sheet_55195/heart/heart_040.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 1,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_javidan_20261129_172645/heart/heart_057.png",
+      "path": "raw/sheet_javidan_20261129_172645/heart/heart_041.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 3,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_javidan_20261129_172645/heart/heart_058.png",
+      "path": "raw/sheet_javidan_20261129_172645/heart/heart_042.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 4,
+      "column": 5,
+      "label": "heart",
+      "path": "raw/sheet_javidan_20261129_172645/heart/heart_043.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 5,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_javidan_20261129_172645/heart/heart_059.png",
+      "path": "raw/sheet_javidan_20261129_172645/heart/heart_044.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 6,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_javidan_20261129_172645/heart/heart_060.png",
+      "path": "raw/sheet_javidan_20261129_172645/heart/heart_045.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172645.jpg",
+      "row": 7,
+      "column": 5,
+      "label": "heart",
+      "path": "raw/sheet_javidan_20261129_172645/heart/heart_046.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 1,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_javidan_20261129_172726/heart/heart_061.png",
+      "path": "raw/sheet_javidan_20261129_172726/heart/heart_047.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 3,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_javidan_20261129_172726/heart/heart_062.png",
+      "path": "raw/sheet_javidan_20261129_172726/heart/heart_048.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 5,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_javidan_20261129_172726/heart/heart_063.png",
+      "path": "raw/sheet_javidan_20261129_172726/heart/heart_049.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 6,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_javidan_20261129_172726/heart/heart_064.png",
+      "path": "raw/sheet_javidan_20261129_172726/heart/heart_050.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_172726.jpg",
+      "row": 7,
+      "column": 5,
+      "label": "heart",
+      "path": "raw/sheet_javidan_20261129_172726/heart/heart_051.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 1,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_javidan_20261129_173324/heart/heart_065.png",
+      "path": "raw/sheet_javidan_20261129_173324/heart/heart_052.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 2,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_javidan_20261129_173324/heart/heart_066.png",
+      "path": "raw/sheet_javidan_20261129_173324/heart/heart_053.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 3,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_javidan_20261129_173324/heart/heart_067.png",
+      "path": "raw/sheet_javidan_20261129_173324/heart/heart_054.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 5,
+      "column": 5,
+      "label": "heart",
+      "path": "raw/sheet_javidan_20261129_173324/heart/heart_055.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 6,
+      "column": 5,
+      "label": "heart",
+      "path": "raw/sheet_javidan_20261129_173324/heart/heart_056.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173324.jpg",
+      "row": 7,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_javidan_20261129_173324/heart/heart_068.png",
+      "path": "raw/sheet_javidan_20261129_173324/heart/heart_057.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 1,
+      "column": 5,
+      "label": "heart",
+      "path": "raw/sheet_javidan_20261129_173352/heart/heart_058.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 2,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_javidan_20261129_173352/heart/heart_069.png",
+      "path": "raw/sheet_javidan_20261129_173352/heart/heart_059.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 3,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_javidan_20261129_173352/heart/heart_070.png",
+      "path": "raw/sheet_javidan_20261129_173352/heart/heart_060.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 4,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_javidan_20261129_173352/heart/heart_071.png",
+      "path": "raw/sheet_javidan_20261129_173352/heart/heart_061.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 5,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_javidan_20261129_173352/heart/heart_072.png",
+      "path": "raw/sheet_javidan_20261129_173352/heart/heart_062.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173352.jpg",
+      "row": 6,
+      "column": 5,
+      "label": "heart",
+      "path": "raw/sheet_javidan_20261129_173352/heart/heart_063.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173417.jpg",
+      "row": 1,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_javidan_20261129_173417/heart/heart_073.png",
+      "path": "raw/sheet_javidan_20261129_173417/heart/heart_064.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173417.jpg",
+      "row": 2,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_javidan_20261129_173417/heart/heart_074.png",
+      "path": "raw/sheet_javidan_20261129_173417/heart/heart_065.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173417.jpg",
+      "row": 3,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_javidan_20261129_173417/heart/heart_075.png",
+      "path": "raw/sheet_javidan_20261129_173417/heart/heart_066.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173417.jpg",
+      "row": 7,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_javidan_20261129_173417/heart/heart_076.png",
+      "path": "raw/sheet_javidan_20261129_173417/heart/heart_067.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173631.jpg",
+      "row": 2,
+      "column": 5,
+      "label": "heart",
+      "path": "raw/sheet_javidan_20261129_173631/heart/heart_068.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173631.jpg",
+      "row": 3,
+      "column": 5,
+      "label": "heart",
+      "path": "raw/sheet_javidan_20261129_173631/heart/heart_069.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173631.jpg",
+      "row": 6,
+      "column": 5,
+      "label": "heart",
+      "path": "raw/sheet_javidan_20261129_173631/heart/heart_070.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173631.jpg",
+      "row": 7,
+      "column": 5,
+      "label": "heart",
+      "path": "raw/sheet_javidan_20261129_173631/heart/heart_071.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 1,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_javidan_20261129_173649/heart/heart_077.png",
+      "path": "raw/sheet_javidan_20261129_173649/heart/heart_072.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 2,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_javidan_20261129_173649/heart/heart_078.png",
+      "path": "raw/sheet_javidan_20261129_173649/heart/heart_073.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 3,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_javidan_20261129_173649/heart/heart_079.png",
+      "path": "raw/sheet_javidan_20261129_173649/heart/heart_074.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 4,
+      "column": 5,
+      "label": "heart",
+      "path": "raw/sheet_javidan_20261129_173649/heart/heart_075.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 5,
+      "column": 5,
+      "label": "heart",
+      "previous_path": "sheet_javidan_20261129_173649/heart/heart_080.png",
+      "path": "raw/sheet_javidan_20261129_173649/heart/heart_076.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173649.jpg",
+      "row": 7,
+      "column": 5,
+      "label": "heart",
+      "path": "raw/sheet_javidan_20261129_173649/heart/heart_077.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173750.jpg",
+      "row": 1,
+      "column": 5,
+      "label": "heart",
+      "path": "raw/sheet_javidan_20261129_173750/heart/heart_078.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173750.jpg",
+      "row": 4,
+      "column": 5,
+      "label": "heart",
+      "path": "raw/sheet_javidan_20261129_173750/heart/heart_079.png"
+    },
+    {
+      "contributor": "javidan",
+      "source_sheet": "20261129_173750.jpg",
+      "row": 5,
+      "column": 5,
+      "label": "heart",
+      "path": "raw/sheet_javidan_20261129_173750/heart/heart_080.png"
+    }
+  ]
+}
