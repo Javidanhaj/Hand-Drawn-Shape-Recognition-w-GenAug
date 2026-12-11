@@ -1,0 +1,301 @@
+{
+  "detector": {
+    "inputShape": [
+      128,
+      128,
+      1
+    ],
+    "layers": [
+      {
+        "type": "Conv2D",
+        "config": {
+          "filters": 12,
+          "kernelSize": [
+            5,
+            5
+          ],
+          "strides": [
+            1,
+            1
+          ],
+          "padding": "same",
+          "activation": "relu"
+        },
+        "weights": [
+          {
+            "shape": [
+              5,
+              5,
+              1,
+              12
+            ],
+            "start": 0,
+            "length": 300
+          },
+          {
+            "shape": [
+              12
+            ],
+            "start": 300,
+            "length": 12
+          }
+        ]
+      },
+      {
+        "type": "MaxPooling2D",
+        "config": {
+          "poolSize": [
+            2,
+            2
+          ],
+          "strides": [
+            2,
+            2
+          ],
+          "padding": "valid"
+        },
+        "weights": []
+      },
+      {
+        "type": "Conv2D",
+        "config": {
+          "filters": 24,
+          "kernelSize": [
+            3,
+            3
+          ],
+          "strides": [
+            1,
+            1
+          ],
+          "padding": "same",
+          "activation": "relu"
+        },
+        "weights": [
+          {
+            "shape": [
+              3,
+              3,
+              12,
+              24
+            ],
+            "start": 312,
+            "length": 2592
+          },
+          {
+            "shape": [
+              24
+            ],
+            "start": 2904,
+            "length": 24
+          }
+        ]
+      },
+      {
+        "type": "MaxPooling2D",
+        "config": {
+          "poolSize": [
+            2,
+            2
+          ],
+          "strides": [
+            2,
+            2
+          ],
+          "padding": "valid"
+        },
+        "weights": []
+      },
+      {
+        "type": "Conv2D",
+        "config": {
+          "filters": 36,
+          "kernelSize": [
+            3,
+            3
+          ],
+          "strides": [
+            1,
+            1
+          ],
+          "padding": "same",
+          "activation": "relu"
+        },
+        "weights": [
+          {
+            "shape": [
+              3,
+              3,
+              24,
+              36
+            ],
+            "start": 2928,
+            "length": 7776
+          },
+          {
+            "shape": [
+              36
+            ],
+            "start": 10704,
+            "length": 36
+          }
+        ]
+      },
+      {
+        "type": "MaxPooling2D",
+        "config": {
+          "poolSize": [
+            2,
+            2
+          ],
+          "strides": [
+            2,
+            2
+          ],
+          "padding": "valid"
+        },
+        "weights": []
+      },
+      {
+        "type": "Conv2D",
+        "config": {
+          "filters": 64,
+          "kernelSize": [
+            3,
+            3
+          ],
+          "strides": [
+            1,
+            1
+          ],
+          "padding": "same",
+          "activation": "relu"
+        },
+        "weights": [
+          {
+            "shape": [
+              3,
+              3,
+              36,
+              64
+            ],
+            "start": 10740,
+            "length": 20736
+          },
+          {
+            "shape": [
+              64
+            ],
+            "start": 31476,
+            "length": 64
+          }
+        ]
+      },
+      {
+        "type": "Conv2D",
+        "config": {
+          "filters": 64,
+          "kernelSize": [
+            3,
+            3
+          ],
+          "strides": [
+            1,
+            1
+          ],
+          "padding": "same",
+          "activation": "relu"
+        },
+        "weights": [
+          {
+            "shape": [
+              3,
+              3,
+              64,
+              64
+            ],
+            "start": 31540,
+            "length": 36864
+          },
+          {
+            "shape": [
+              64
+            ],
+            "start": 68404,
+            "length": 64
+          }
+        ]
+      },
+      {
+        "type": "Conv2D",
+        "config": {
+          "filters": 48,
+          "kernelSize": [
+            3,
+            3
+          ],
+          "strides": [
+            1,
+            1
+          ],
+          "padding": "same",
+          "activation": "relu"
+        },
+        "weights": [
+          {
+            "shape": [
+              3,
+              3,
+              64,
+              48
+            ],
+            "start": 68468,
+            "length": 27648
+          },
+          {
+            "shape": [
+              48
+            ],
+            "start": 96116,
+            "length": 48
+          }
+        ]
+      },
+      {
+        "type": "Conv2D",
+        "config": {
+          "filters": 10,
+          "kernelSize": [
+            1,
+            1
+          ],
+          "strides": [
+            1,
+            1
+          ],
+          "padding": "valid",
+          "activation": "linear"
+        },
+        "weights": [
+          {
+            "shape": [
+              1,
+              1,
+              48,
+              10
+            ],
+            "start": 96164,
+            "length": 480
+          },
+          {
+            "shape": [
+              10
+            ],
+            "start": 96644,
+            "length": 10
+          }
+        ]
+      }
+    ]
+  }
+}

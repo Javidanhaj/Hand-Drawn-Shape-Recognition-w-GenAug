@@ -15,7 +15,25 @@ Synthetic augmentation did not improve the top-label results in this experiment.
 
 [Error analysis and per-class scores](results/ANALYSIS.md) · [Confusion matrices](runs/v1/test/confusion_matrices.png) · [Project report](docs/Project_Report.pdf)
 
-## Run the demo
+## Browser demo
+
+The GitHub Pages version in [docs/](docs/) runs both trained CNNs and the cVAE decoder with TensorFlow.js. Photos and drawings are processed in the browser. The page uses the same model weights, with browser image resizing for its 32 × 32 input.
+
+To preview the site from the repository root:
+
+~~~sh
+python -m http.server 8000 --directory docs
+~~~
+
+Open http://localhost:8000. To publish, push the new files, then choose **Settings → Pages → Deploy from a branch → main → /docs**. TensorFlow.js is bundled with its [Apache 2.0 license](docs/shape-site/vendor/LICENSE.txt).
+
+To regenerate the browser weights from the saved Keras checkpoints, run python tools/export_pages_models.py in the training environment.
+
+### Webcam and multiple shapes
+
+Select **Webcam**, start the camera, and capture a frame. Webcam access requires localhost or HTTPS and your permission. The camera stops after capture. Select **Multiple shapes** to draw or photograph several shapes and see each detection box. Use **Crowded or faint sheet** for overlapping inference tiles and contrast adjustment. See the [detector results and training notes](results/detection/README.md).
+
+## Run the Python demo
 
 From the repository root, use a 64-bit Python 3.12 environment:
 

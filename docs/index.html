@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try a hand-drawn shape recognizer and compare two Keras classifiers in your browser.">
+  <title>Hand-Drawn Shape Lab</title>
+  <link rel="stylesheet" href="./shape-site/styles.css">
+  <script defer src="./shape-site/vendor/tf.min.js"></script>
+  <script type="module" src="./shape-site/app.mjs"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">△</span> Shape Lab</a>
+    <nav aria-label="Project sections">
+      <a href="#playground">Try the demo</a>
+      <a href="#results">Results</a>
+      <a href="https://github.com/Javidanhaj/Hand-Drawn-Shape-Recognition-w-GenAug">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="intro">
+      <div>
+        <h1>Draw a shape.<br><span>Compare two models.</span></h1>
+        <p>We trained one CNN on real drawings and another on real and generated drawings. Try a circle, square, triangle, star, or heart and see how their predictions compare.</p>
+      </div>
+      <div class="shape-motif" aria-hidden="true"><span>○</span><span>□</span><span>△</span><span>☆</span><span>♡</span></div>
+    </div>
+
+    <section id="playground" class="workspace" aria-label="Shape recognition playground">
+      <div class="card input-card">
+        <div class="card-head">
+          <h2>Shape input</h2>
+          <p id="model-status" class="model-status" role="status">Loading models…</p>
+        </div>
+        <fieldset class="task-choice">
+          <legend>Recognition mode</legend>
+          <label><input type="radio" name="task" value="single" checked> One shape</label>
+          <label><input type="radio" name="task" value="multiple"> Multiple shapes</label>
+        </fieldset>
+        <div class="modes" aria-label="Input method">
+          <button id="draw-mode" type="button" aria-pressed="true">Draw</button>
+          <button id="upload-mode" type="button" aria-pressed="false">Upload photo</button>
+          <button id="camera-mode" type="button" aria-pressed="false">Webcam</button>
+        </div>
+        <div id="draw-panel" class="input-panel">
+          <canvas id="drawing" width="360" height="360" aria-label="Draw one shape with your mouse or finger">Drawing requires canvas support. You can also upload a photo.</canvas>
+        </div>
+        <div id="upload-panel" class="input-panel upload-panel" hidden>
+          <img id="photo" alt="Selected shape photo" hidden>
+          <p id="photo-hint">Choose a photo of one shape on light paper.</p>
+          <label class="file-label">Choose photo<input id="file" type="file" accept="image/*"></label>
+        </div>
+        <div id="camera-panel" class="input-panel upload-panel" hidden>
+          <video id="camera-video" aria-label="Live webcam preview" autoplay playsinline muted hidden></video>
+          <canvas id="camera-frame" aria-label="Captured webcam image" hidden></canvas>
+          <p id="camera-status" role="status">Start the camera to capture a photo.</p>
+          <div class="controls">
+            <button id="camera-start" type="button">Start camera</button>
+            <button id="camera-capture" type="button" hidden>Capture photo</button>
+            <button id="camera-stop" type="button" hidden>Stop camera</button>
+          </div>
+        </div>
+        <label id="crowded-option" class="crowded-option" hidden>
+          <input id="crowded" type="checkbox"> Crowded or faint sheet
+        </label>
+        <div class="controls">
+          <button id="classify" class="primary" type="button" disabled>Classify shape</button>
+          <button id="clear" type="button">Clear</button>
+          <button id="example" type="button">Try an example</button>
+        </div>
+      </div>
+
+      <div class="card prediction-card">
+        <h2 id="prediction-title">Model predictions</h2>
+        <p id="prediction-status" class="muted" role="status">Draw, upload, or capture a shape to compare the two classifiers.</p>
+        <div id="model-results" class="model-results">
+          <article class="prediction real">
+            <h3>CNN A</h3><p class="model-label">Real drawings</p>
+            <p id="top-a" class="prediction-label">—</p>
+            <ul id="scores-a" class="scores" aria-label="CNN A class scores"></ul>
+          </article>
+          <article class="prediction synthetic">
+            <h3>CNN B</h3><p class="model-label">Real + generated</p>
+            <p id="top-b" class="prediction-label">—</p>
+            <ul id="scores-b" class="scores" aria-label="CNN B class scores"></ul>
+          </article>
+        </div>
+        <div id="preview-wrap" class="preview" hidden>
+          <canvas id="preview" width="32" height="32" aria-label="32 by 32 image used by the models"></canvas>
+          <span>Prepared model input · 32 × 32</span>
+        </div>
+        <div id="detection-results" class="detection-results" hidden>
+          <canvas id="detection-view" aria-label="Photo with labeled detection boxes"></canvas>
+          <ul id="detection-list" aria-label="Detected shapes"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card generator" aria-labelledby="generator-title">
+      <div class="generator-head">
+        <div><h2 id="generator-title">Generate new drawings</h2><p class="muted">Sample eight drawings from the trained conditional VAE.</p></div>
+        <div class="controls">
+          <label for="shape-class">Shape</label>
+          <select id="shape-class">
+            <option value="0">Circle</option><option value="1">Square</option><option value="2">Triangle</option><option value="3">Star</option><option value="4">Heart</option>
+          </select>
+          <button id="generate" class="primary" type="button" disabled>Generate</button>
+        </div>
+      </div>
+      <div id="gallery" class="gallery" aria-live="polite"></div>
+    </section>
+
+    <section id="results" class="card study">
+      <div>
+        <h2>Did the generated data help?</h2>
+        <p>Both models classified <strong>54 of 55</strong> held-out real drawings correctly. Adding 236 cVAE samples did not change the accuracy or macro F1 on this test set. Both models missed the same square.</p>
+        <div class="metrics">
+          <div><strong>98.18%</strong><span>Accuracy, both CNNs</span></div>
+          <div><strong>0.9818</strong><span>Macro F1, both CNNs</span></div>
+          <div><strong>400</strong><span>Real drawings</span></div>
+        </div>
+        <p class="muted">The test set comes from two held-out sheets. Separate demo checks found errors on graph paper, at strong camera angles, and on unusually wide triangles.</p>
+        <p class="muted">The separate Tiny YOLO-style detector scored <strong>0.674 mAP@0.50</strong> on 160 held-out composites made from real test crops. Multi-shape phone photos may be harder.</p>
+        <a class="report" href="./Project_Report.pdf">Read the project report ↗</a>
+      </div>
+      <figure><img src="./shape-site/representative-cases.png" alt="Five held-out drawings and both CNN predictions, including a square misclassified as a triangle" loading="lazy"><figcaption>One held-out example per class.</figcaption></figure>
+    </section>
+  </main>
+  <footer>Hand-Drawn Shape Lab <span>Drawings and predictions stay in your browser.</span></footer>
+</body>
+</html>
+

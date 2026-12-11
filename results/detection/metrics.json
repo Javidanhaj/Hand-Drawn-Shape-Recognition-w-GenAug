@@ -1,0 +1,36 @@
+{
+  "images": 160,
+  "map50": 0.6736689453620527,
+  "per_class": {
+    "circle": {
+      "ap50": 0.7189232412952119,
+      "support": 183,
+      "detections_at_0_30": 156,
+      "correct_at_0_30": 129
+    },
+    "square": {
+      "ap50": 0.6800180528689941,
+      "support": 166,
+      "detections_at_0_30": 262,
+      "correct_at_0_30": 129
+    },
+    "triangle": {
+      "ap50": 0.6853317121969474,
+      "support": 191,
+      "detections_at_0_30": 192,
+      "correct_at_0_30": 132
+    },
+    "star": {
+      "ap50": 0.7352167406440381,
+      "support": 170,
+      "detections_at_0_30": 228,
+      "correct_at_0_30": 139
+    },
+    "heart": {
+      "ap50": 0.5488549798050721,
+      "support": 176,
+      "detections_at_0_30": 128,
+      "correct_at_0_30": 97
+    }
+  }
+}
